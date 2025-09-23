@@ -22,6 +22,8 @@ export default {
         primary: {
           DEFAULT: "hsl(var(--primary))",
           foreground: "hsl(var(--primary-foreground))",
+          light: "hsl(var(--primary-light))",
+          dark: "hsl(var(--primary-dark))",
         },
         secondary: {
           DEFAULT: "hsl(var(--secondary))",
@@ -62,6 +64,14 @@ export default {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
+      },
+      boxShadow: {
+        'gold': '0 4px 20px hsl(var(--primary) / 0.3)',
+        'elegant': '0 8px 32px hsl(var(--primary) / 0.15)',
+        'card': '0 2px 12px hsl(var(--primary) / 0.1)',
+      },
+      transitionDuration: {
+        '800': '800ms',
       },
       keyframes: {
         "accordion-down": {
