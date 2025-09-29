@@ -176,4 +176,60 @@ All colors MUST be HSL.
   .calendar-day.selected {
     @apply bg-gradient-to-br from-primary to-primary-light text-primary-foreground;
   }
+
+  /* Portfolio Custom Styles */
+  .portfolio-card {
+    @apply bg-white/80 dark:bg-slate-800/80 backdrop-blur-sm border-0 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500;
+  }
+
+  .portfolio-card:hover {
+    @apply transform scale-105;
+  }
+
+  .portfolio-image {
+    @apply w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500;
+  }
+
+  .portfolio-overlay {
+    @apply absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300;
+  }
+
+  .tech-badge {
+    @apply text-xs px-2 py-1 rounded-full border border-amber-200 dark:border-amber-700 text-amber-700 dark:text-amber-300 bg-amber-50 dark:bg-amber-900/20;
+  }
+
+  .feature-item {
+    @apply flex items-start space-x-2 text-sm text-muted-foreground;
+  }
+
+  .feature-dot {
+    @apply w-2 h-2 bg-amber-500 rounded-full mt-2 flex-shrink-0;
+  }
+
+  /* Admin Form Styles */
+  .admin-form-tab {
+    @apply data-[state=active]:bg-amber-100 data-[state=active]:text-amber-700 dark:data-[state=active]:bg-amber-900/20 dark:data-[state=active]:text-amber-300;
+  }
+
+  .admin-preview-card {
+    @apply p-4 bg-gradient-to-r from-amber-50 to-amber-100 dark:from-amber-900/20 dark:to-amber-800/20 border-amber-200 dark:border-amber-700 rounded-lg;
+  }
+
+  /* Clients Carousel Animation */
+  .animate-scroll {
+    animation: scroll 30s linear infinite;
+  }
+
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  .animate-scroll:hover {
+    animation-play-state: paused;
+  }
 }
